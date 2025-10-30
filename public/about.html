@@ -1,0 +1,60 @@
+<html>
+    <!-- the html elements contain the head and body elements as content -->
+     <head>
+        <!-- head elements represent attributes /more more information about the metadata of the web page -->
+         <!--stylings, fonts : link to css pages for styling purposes  -->
+         <!-- title of the window /active tab of the web page -->
+          <title>Merlin Class Home</title>
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <style>
+             /* make the container div become a grid container */
+             #grid-container{
+                display: grid;
+                grid-template-areas:
+                'n n n n'
+                's  m m m'
+                'f f f f'
+                ;
+             }
+             #navbar{
+                background-color: blue;
+                grid-area: n;
+                margin: 5px;
+             }
+             #footer{background-color:chartreuse;
+            grid-area: f;
+            margin;}
+             /* media content */
+             @media screen and 
+                (max-width: 768px){
+                    #grid-container{
+                        display:grid;
+                        grid-template-areas: 
+                        'n n n n'
+                        's s s s'
+                        'm m m m'
+                         'f f f f'
+                         ;
+                    }
+             }
+             #footer{
+                background-color: black;
+             }
+          </style>
+          <link rel="stylesheet" href="../css/style.css">
+     </head>
+     <body>
+<div id="grid-container">
+    <div id="navbar">Navbar</div>
+    <div id="sideMenu">SideMenu</div>
+    <div id="flex-container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+ </div>
+    <div id="MainContent"> Main Content</div>
+    <div id="footer">Footer</div>
+</div>
+     </body>
+     </html>
