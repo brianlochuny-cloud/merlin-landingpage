@@ -16,6 +16,60 @@ button{
                padding: 10px;
                color: black;
             }
+             /* 1.Make the container div become a grid container  */
+               #grid-container {
+                    display: grid;
+                    grid-template-areas:
+                    'N N N N'
+                    'S M M M'
+                    'F F F F'
+                     ;
+               }
+               #Navbar{
+                    background-color:blue ;
+                    grid-area:N ;
+                    margin: 5px;
+               }
+               #SideMenu{
+                    background-color: rgb(188, 188, 10);
+                    grid-area:S;
+                     margin: 5px;
+               }
+               #MainContent{
+                    background-color: orange;
+                    grid-area: M;
+                     margin: 5px;
+               }
+               #Footer{
+                  
+                    grid-area: F;
+                     margin: 5px;
+               } 
+               #flex-container{
+                 display: flex;
+                 flex-direction:column ;   
+               }
+               .center-box{
+                  display: flex;
+                  justify-content: center;
+                  align-items:center ;
+               }
+               .center-box img{
+                  width:300px ;
+                  border-radius: 5px;
+               }
+               /* media queries */
+               @media screen and (max-width: 768px) {
+                    #grid-container{
+                         display: grid;
+                         grid-template-areas: 
+                         'N N N N'
+                         'S S S S'
+                         'M M M M'
+                         'F F F F '
+                         ;
+                         
+                    }
+                   
             
-            
-
+               }

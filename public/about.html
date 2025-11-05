@@ -13,55 +13,6 @@
           <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
           <!-- internal css -->
            <style>
-               /* 1.Make the container div become a grid container  */
-               #grid-container {
-                    display: grid;
-                    grid-template-areas:
-                    'N N N N'
-                    'S M M M'
-                    'F F F F'
-                     ;
-               }
-               #Navbar{
-                    background-color:blue ;
-                    grid-area:N ;
-                    margin: 5px;
-               }
-               #SideMenu{
-                    background-color: rgb(188, 188, 10);
-                    grid-area:S;
-                     margin: 5px;
-               }
-               #MainContent{
-                    background-color: orange;
-                    grid-area: M;
-                     margin: 5px;
-               }
-               #Footer{
-                    background-color: chartreuse;
-                    grid-area: F;
-                     margin: 5px;
-               } 
-               #flex-container{
-                 display: flex;
-                 flex-direction:row ;   
-               }
-               /* media queries */
-               @media screen and (max-width: 768px) {
-                    #grid-container{
-                         display: grid;
-                         grid-template-areas: 
-                         'N N N N'
-                         'S S S S'
-                         'M M M M'
-                         'F F F F '
-                         ;
-                         
-                    }
-                    #Footer{
-                         background-color: black;
-                    }
-}
                
            </style>
            <link rel="stylesheet"href="../css/style.css"/>
@@ -115,8 +66,36 @@
                </div>
           </div>
      </div>
-     <div id="MainContent">Main Content </div>
-     <div id="Footer"> Footer</div>
+     <div id="MainContent">
+          <p id="paraJS">
+               Hello, JS implementation example here
+          </p>
+          <button class="btn btn-success" id="ClickEffect">
+               Click me to change
+          </button>
+     </div>
+     <div id="footer"> 
+          <form action="" id="ContactForm">
+  <div class="mb-3 mt-3">
+    <label for="email" class="form-label">Email:</label>
+    <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
+  </div>
+  <div class="mb-3">
+    <label for="Phone" class="form-label">PhoneNo:</label>
+    <input type="number" class="form-control" id="phoneNo" placeholder="phone" name="phone">
+  </div>
+  <div class="mb-3">
+    <label for="Your name" class="form-label">Full name:</label>
+    <input type="text" class="form-control" id="fName" placeholder="Enter your name" name="name">
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+     </div>
 </div>
+<!-- write JS/JS needs HTML elements to work with if utilized F.E (front end) implementation tool.-->
+ 
+ <!-- or you can link the HTML to an external JS file-->
+  <script src="../js/script.js">
+  </script>
      </body>
      </html>
